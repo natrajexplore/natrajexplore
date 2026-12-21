@@ -5,7 +5,7 @@
 
 # Nataraj Angappan
 
-#### Cisco ISE &amp; Wireless Technical Lead · Network Security · AI Automation
+#### Cisco ISE &amp; Wireless Infra Ops Engineer · Network Security · AI Automation
 
 <a href="https://github.com/natrajexplore">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=800&height=50&lines=Cisco+ISE+%26+Wireless+Technical+Lead+%40+Cognizant;NAC+%7C+Catalyst+Wireless+%7C+RF+Troubleshooting;Building+RAG%2C+Agents+%26+Small+Language+Models;Grounded+answers.+Evidence+trails.+Humans+in+the+loop." alt="Typing SVG" />
